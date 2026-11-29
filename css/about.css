@@ -1,1 +1,200 @@
 /* About page styles */
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 35px;
+    padding-bottom: 60px;
+    color: #111827e;
+    font-family:'Plus Jakarta Sans';
+}
+
+#mission span{
+    color: #051842;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+#mission h2{
+    font-family:'Outfit';
+    font-size: 50px;
+    color: #0a296b;
+    margin-bottom: 9px;
+}
+
+#mission p{
+    max-width: 620px;
+    font-size: 16px;
+    color: aqua;
+    margin-bottom: 25px;
+
+}
+
+.three{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 19px;
+    margin-bottom: 26px;
+    
+
+}
+
+.three h3{
+    font-family: 'Outfit';
+    font-size: 16px;
+    color: aquamarine;
+    margin: 0 0 10px;
+    
+}
+
+.tree p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: bisque;
+}
+
+img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 18px;
+    border-radius: 9px;
+    border: 1px solid #051842;
+    padding: 7px;
+}
+
+
+#exchange{
+    background: #8eabe9;
+    border: 1px solid #051842;
+    border-radius: 11px;
+    padding: 22px;
+    min-height: 160px;
+    box-sizing: border-box;
+}
+
+#community{
+    background: #8eabe9;
+    border: 1px solid #051842;
+    border-radius: 10px;
+    padding: 22px;
+    min-height: 160px;
+    box-sizing: border-box;
+}
+
+#teaching{
+    background: #8eabe9;
+    border: 1px solid #051842;
+    border-radius: 10px;
+    padding: 22px;
+    min-height: 160px;
+    box-sizing: border-box;
+}
+
+.two{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+}
+
+.two h3{
+    font-family: Outfit;
+    font-size: 20px;
+    margin: 0 0 13px;
+    color: bisque;
+}
+
+.two p{
+    font-size: 14px;
+    line-height: 1.7;
+    color: #051842;
+    margin: 0 0 12px;
+
+}
+
+#why{
+    background: #62759e;
+    border: 1px solid #051842;
+    border-radius: 11px;
+    padding: 22px;
+    box-sizing: border-box;
+
+}
+
+#questions{
+    background: #62759e;
+    border: 1px solid #051842;
+    border-radius: 11px;
+    padding: 22px;
+    box-sizing: border-box;
+
+}
+
+#guildline{
+    background: #3b71e7;
+    border: 1px solid #0a296b;
+    border-radius: 9px;
+    padding: 16px;
+    margin-top: 18px;
+}
+
+#guildline h5{
+    font-size: 14px;
+    margin: 0 0 10px;
+    color: #051842;
+}
+
+#guildline li{
+    font-size: 13px;
+    line-height: 1.8;
+    color: #0a296b;
+    margin-left: 17px;
+}
+
+#use{
+    background: #9aa5be;
+    border: 1px solid #051842;
+    border-radius: 9px;
+    padding: 22px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+
+}
+
+#exchange1{
+    background: #9aa5be;
+    border: 1px solid #051842;
+    border-radius: 9px;
+    padding: 22px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+
+}
+
+#want{
+    background: #9aa5be;
+    border: 1px solid #051842;
+    border-radius: 9px;
+    padding: 22px;
+    box-sizing: border-box;
+
+}
+
+#questions p{
+    font-weight: bold;
+    color: #0a296b;
+
+
+}
+
+#questions li{
+    margin-left: 17px;
+    font-size: 13px;
+
+}
+
+hr{
+    margin-top: 22px;
+    margin-bottom: 22px;
+    color: #051842;
+}
