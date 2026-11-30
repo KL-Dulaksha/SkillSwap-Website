@@ -1,8 +1,12 @@
 /* Home page styles */
 
 .hero {
-    background-color: var(--dark-950);
+    background-color: var(--dark-1000);
     padding-bottom: 4rem;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
 }
 
 .hero-container {
@@ -11,7 +15,7 @@
     grid-template-columns: 1fr 1fr;
     min-height: 100vh;
     align-items: center;
-    padding-top: 3rem;
+    padding-top: 2rem;
     padding-bottom: 3rem;
 }
 
@@ -81,7 +85,7 @@
 .hero-social {
     display: grid;
     gap: 0.75rem;
-    background-color: var(--dark-900);
+    background-color: var(--gray-850);
     border: 1px solid rgba(255, 255, 255, 0.08);
     width: fit-content;
     padding: 1rem 1.25rem;
@@ -156,7 +160,7 @@
     display: grid;
     gap: 1.5rem;
     align-content: center;
-    background-color: var(--dark-900);
+    background-color: var(--gray-850);
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 1rem;
     padding: 2rem;
@@ -596,6 +600,18 @@
 .reveal.show{
     opacity: 1;
     transform: translateY(0);
+}
+
+/* fade in animation for hero left */
+.middle-card-middle,
+.hero-image-bottom p{
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.middle-card-middle.fade,
+.hero-image-bottom p.fade{
+    opacity: 0;
+    transform: translateY(4px);
 }
 
 /* responsive */
