@@ -40,10 +40,12 @@ button, input, select, textarea {
   --gray-500: #64748B;
   --gray-700: #404040;
   --gray-800: #1E293B;
+  --gray-850: #11151C;
   --gray-900: #171717;
   --dark-800: #111827;
   --dark-900: #0F172A;
   --dark-950: #090D16;
+  --dark-1000: #0B0E14;
 
   /* Blues */
   --blue-100: #E0F2FE;
