@@ -10,7 +10,7 @@ main{
 }
 
 #mission span{
-    color: #0369A1;
+    color:var(--blue-500);
     font-size: 12px;
     letter-spacing: 1px;
     font-weight: bold;
@@ -19,14 +19,14 @@ main{
 #mission h2{
     font-family:'Outfit';
     font-size: 50px;
-    color: #000000;
+    color: var(--dark-800);
     margin-bottom: 9px;
 }
 
 #mission p{
     max-width: 620px;
     font-size: 16px;
-    color: rgb(59, 59, 59);
+    color:var(--gray-700);
     margin-bottom: 25px;
 
 }
@@ -43,7 +43,7 @@ main{
 .three h3{
     font-family: 'Outfit';
     font-size: 16px;
-    color: rgb(0, 0, 0);
+    color:var(--dark-950);
     margin: 0 0 10px;
     
 }
@@ -51,7 +51,7 @@ main{
 .tree p{
     font-size: 14px;
     line-height: 1.6;
-    color: rgb(0, 0, 0);
+    color: var(--dark-950);
 }
 
 .three img{
@@ -60,13 +60,15 @@ main{
     margin-bottom: 18px;
     border-radius: 9px;
     padding: 7px;
-    background: #0369A1;
+    background: var(--blue-700);
+    max-width: 100%;
+    height: auto;
 }
 
 
 #exchange{
-    background: #f1f3f8;
-    border: 1px solid #d9d7ec;
+    background:var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 11px;
     padding: 22px;
     min-height: 160px;
@@ -75,12 +77,12 @@ main{
 }
 
 #exchange:hover{
-    border-color: rgb(0, 0, 0);
+    border-color:var(--dark-900);
 }
 
 #community{
-    background: #f1f3f8;
-    border: 1px solid #d9d7ec;
+    background: var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 10px;
     padding: 22px;
     min-height: 160px;
@@ -89,12 +91,12 @@ main{
 }
 
 #community:hover{
-    border-color: rgb(0, 0, 0);
+    border-color: var(--dark-900);
 }
 
 #teaching{
-    background: #f1f3f8;
-    border: 1px solid #d9d7ec;
+    background: var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 10px;
     padding: 22px;
     min-height: 160px;
@@ -103,7 +105,7 @@ main{
 }
 
 #teaching:hover{
-    border-color: rgb(0, 0, 0);
+    border-color:var(--dark-900);
 }
 
 .two{
@@ -117,20 +119,20 @@ main{
     font-family: Outfit;
     font-size: 20px;
     margin: 0 0 13px;
-    color: rgb(0, 0, 0);
+    color: var(--dark-800);
 }
 
 .two p{
     font-size: 16px;
     line-height: 1.7;
-    color: #2d2e2e;
+    color: var(--dark-800);
     margin: 0 0 12px;
 
 }
 
 #why{
-    background: #f1f3f8;
-    border: 1px solid #d9d7ec;
+    background: var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 11px;
     padding: 22px;
     box-sizing: border-box;
@@ -139,12 +141,12 @@ main{
 }
 
 #why:hover{
-    border-color: rgb(0, 0, 0);
+    border-color: var(--dark-900);
 }
 
 #questions{
-    background: #f1f3f8;
-    border: 1px solid #d9d7ec;
+    background: var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 11px;
     padding: 22px;
     box-sizing: border-box;
@@ -153,12 +155,12 @@ main{
 }
 
 #questions:hover{
-    border-color: rgb(0, 0, 0);
+    border-color: var(--dark-900);
 }
 
 #guildline{
-    background: #e6e9f1;
-    border: 1px solid #cfd5e7;
+    background: var(--white-300);
+    border: 1px solid var(--white-500);
     border-radius: 9px;
     padding: 16px;
     margin-top: 18px;
@@ -167,40 +169,126 @@ main{
 #guildline h5{
     font-size: 15px;
     margin: 0 0 10px;
-    color: #000000;
+    color:var(--dark-800);
 }
 
 #guildline li{
     font-size: 14px;
     line-height: 1.8;
-    color: #2c2c2c;
+    color: var(--gray-700);
     margin-left: 17px;
 }
 
 .forall{
-    background: #e6e9f1;
+    background: var(--white-300);
     border-radius: 9px;
     padding: 15px;
     margin-bottom: 15px;
-    border: 1px solid #cfd5e7;
+    border: 1px solid var(--white-500);
 
 }
 
 #questions summary{
     font-weight: 600;
     margin-bottom: 10px;
-    color: #000000;
+    color: var(--dark-900);
 }
 
 .answer{
     margin-left: 18px;
     font-size: 15px;
-    color: #2e2e2e;
+    color: var(--gray-700);
 
 }
 
 hr{
     margin-top: 22px;
     margin-bottom: 22px;
-    color: #000000;
+    color: var(--dark-900);
+}
+
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 25px 20px;
+    }
+
+    #mission h2 {
+        font-size: 38px;
+    }
+
+    .three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .two {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 20px 15px;
+    }
+
+    #mission h2 {
+        font-size: 30px;
+    }
+
+    #mission p {
+        font-size: 14px;
+    }
+
+    .three {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .three img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .two {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .two h3 {
+        font-size: 18px;
+    }
+
+    .two p {
+        font-size: 14px;
+    }
+
+    #exchange,
+    #community,
+    #teaching,
+    #why,
+    #questions {
+        padding: 17px;
+        min-height: auto;
+    }
+
+    #guildline {
+        padding: 13px;
+    }
+
+    #guildline li {
+        font-size: 13px;
+    }
+
+    .forall {
+        padding: 12px;
+    }
+
+    .answer {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
 }
