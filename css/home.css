@@ -586,6 +586,18 @@
     filter: brightness(0);
 }
 
+/* scroll reveal */
+.reveal{
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* responsive */
 @media (max-width: 960px) {
     .hero-container {
