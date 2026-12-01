@@ -57,7 +57,282 @@
 
   
   <main>
+    <main class="explore-page">
+    <!-- Hero / Page Header -->
+    <section class="explore-hero">
+      <div class="container">
+        <div class="badge-pill">Peer-to-Peer Learning</div>
+        <h1 class="explore-title">Explore Student Skills</h1>
+        <p class="explore-subtitle">
+          Discover talented peers at the University of Ruhuna. Trade what you know for what you want to learn—completely free.
+        </p>
 
+        <!-- Search & Filter Bar -->
+        <div class="explore-controls">
+          <div class="explore-search-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="skillSearchInput" placeholder="Search by skill (e.g., Python, UI Design, Guitar, Calculus)...">
+          </div>
+
+          <div class="explore-sort">
+            <label for="sortSelect">Sort by:</label>
+            <select id="sortSelect">
+              <option value="recent">Recently Added</option>
+              <option value="rating">Highest Rated</option>
+              <option value="swaps">Most Swaps</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="category-chips">
+          <button type="button" class="chip active">All Skills</button>
+          <button type="button" class="chip">Programming & IT</button>
+          <button type="button" class="chip">Design & Creative</button>
+          <button type="button" class="chip">Academics & Math</button>
+          <button type="button" class="chip">Languages</button>
+          <button type="button" class="chip">Music & Arts</button>
+          <button type="button" class="chip">Career & Soft Skills</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Grid Section -->
+    <section class="explore-results">
+      <div class="container">
+        <div class="results-header">
+          <p class="results-count">Showing <strong>6</strong> available skill swaps</p>
+          <button type="button" class="btn-post-skill">+ Offer Your Skill</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-tech">Programming & IT</span>
+              <span class="skill-rating">★ 4.9 (14)</span>
+            </div>
+            <h2 class="skill-title">Full-Stack Web Dev (React & FastAPI)</h2>
+            <p class="skill-desc">
+              I can help you build REST APIs with Python FastAPI and connect them to modern responsive frontends.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">Web Development & Git</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">UI/UX Figma Prototyping</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar">KP</div>
+                <div>
+                  <h3 class="peer-name">Kasun Perera</h3>
+                  <span class="peer-faculty">Faculty of Science • 3rd Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+
+          <!-- Skill Card 2 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-design">Design & Creative</span>
+              <span class="skill-rating">★ 5.0 (9)</span>
+            </div>
+            <h2 class="skill-title">UI/UX Design & Figma Wireframing</h2>
+            <p class="skill-desc">
+              Learn how to design clean user interfaces, design systems, and interactive prototypes for your group projects.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">Figma & Brand Identity</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">Java OOP or SQL Basics</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar avatar-purple">NS</div>
+                <div>
+                  <h3 class="peer-name">Nethmi Silva</h3>
+                  <span class="peer-faculty">Faculty of Technology • 2nd Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+
+          <!-- Skill Card 3 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-academic">Academics & Math</span>
+              <span class="skill-rating">★ 4.8 (21)</span>
+            </div>
+            <h2 class="skill-title">Linear Algebra & Differential Equations</h2>
+            <p class="skill-desc">
+              Struggling with eigenvalues, matrices, or ODEs? Let's break down past paper problems step-by-step.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">University Mathematics</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">Spoken English Practice</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar avatar-green">DR</div>
+                <div>
+                  <h3 class="peer-name">Dilshan Rajapaksha</h3>
+                  <span class="peer-faculty">Faculty of Engineering • 3rd Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+
+          <!-- Skill Card 4 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-music">Music & Arts</span>
+              <span class="skill-rating">★ 4.9 (11)</span>
+            </div>
+            <h2 class="skill-title">Acoustic Guitar Chords & Fingerpicking</h2>
+            <p class="skill-desc">
+              Beginner-friendly sessions on strumming patterns, chord transitions, and playing your favorite songs.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">Acoustic Guitar Basics</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">Video Editing (Premiere)</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar avatar-amber">TF</div>
+                <div>
+                  <h3 class="peer-name">Tharindu Fernando</h3>
+                  <span class="peer-faculty">Faculty of Management • 2nd Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+
+          <!-- Skill Card 5 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-tech">Programming & IT</span>
+              <span class="skill-rating">★ 4.7 (8)</span>
+            </div>
+            <h2 class="skill-title">Cisco Packet Tracer & Network Setup</h2>
+            <p class="skill-desc">
+              Hands-on help with VLAN configuration, Inter-VLAN routing, subnetting, and Wireshark packet analysis.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">Computer Networking</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">Graphic Design / Poster Art</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar avatar-teal">SJ</div>
+                <div>
+                  <h3 class="peer-name">Sanduni Jayawardena</h3>
+                  <span class="peer-faculty">Faculty of Science • 3rd Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+
+          <!-- Skill Card 6 -->
+          <article class="skill-card">
+            <div class="card-top">
+              <span class="skill-category cat-lang">Languages</span>
+              <span class="skill-rating">★ 5.0 (16)</span>
+            </div>
+            <h2 class="skill-title">Japanese Language (JLPT N5 / N4 Prep)</h2>
+            <p class="skill-desc">
+              Learn Hiragana, Katakana, basic Kanji, and conversational Japanese for scholarships or internships.
+            </p>
+
+            <div class="swap-exchange-box">
+              <div class="exchange-item">
+                <span class="exchange-label">OFFERING</span>
+                <span class="exchange-value">Japanese Fundamentals</span>
+              </div>
+              <div class="exchange-divider">⇄</div>
+              <div class="exchange-item">
+                <span class="exchange-label">LOOKING FOR</span>
+                <span class="exchange-value">Excel & Data Analysis</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <div class="peer-info">
+                <div class="peer-avatar avatar-rose">CW</div>
+                <div>
+                  <h3 class="peer-name">Chamodi Wickramasinghe</h3>
+                  <span class="peer-faculty">Faculty of Humanities • 4th Year</span>
+                </div>
+              </div>
+              <button type="button" class="btn-swap">Request Swap</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Pagination -->
+        <div class="explore-pagination">
+          <button type="button" class="page-btn disabled" disabled>&larr; Previous</button>
+          <div class="page-numbers">
+            <button type="button" class="page-num active">1</button>
+            <button type="button" class="page-num">2</button>
+            <button type="button" class="page-num">3</button>
+          </div>
+          <button type="button" class="page-btn">Next &rarr;</button>
+        </div>
+      </div>
+    </section>
+  </main>
   </main>
 
  <!-- stop editing -->
