@@ -57,7 +57,103 @@
 
   
   <main>
+<section id="view-contact" class="view active" aria-labelledby="contact-page-heading">
+      <div class="container py-12">
+        <header class="app-page-header">
+          <div class="app-page-header-content">
+            <p class="page-eyebrow">CAMPUS SUPPORT</p>
+            <h1 id="contact-page-heading" class="app-page-title" tabindex="-1">Get in Touch with SkillSwap</h1>
+            <p class="app-page-subtitle">
+              Have questions about peer exchanges, partnership ideas, or campus feedback? Send us a message.
+            </p>
+          </div>
+          <div class="app-page-header-actions">
+            <a href="mailto:wwwkldulaksha@gmail.com" class="btn btn-secondary">
+              <img src="images/icons/connect.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true">
+              <span>Direct Email</span>
+            </a>
+          </div>
+        </header>
 
+        <div class="contact-grid">
+          <div class="card contact-form-card">
+            <h2 id="contact-form-title" class="contact-card-heading">
+              <img src="images/icons/connect.svg" alt="" width="20" height="20" class="icon-img icon-lg" aria-hidden="true">
+              <span>Send a Message</span>
+            </h2>
+            <p class="contact-card-sub">
+              Fill out the form below and we will respond to your email as soon as possible.
+            </p>
+
+            <form id="contact-form" aria-labelledby="contact-form-title" novalidate="">
+              <div class="form-group">
+                <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="e.g. Dulaksha Bandara" required="" data-error="contact-name-error" aria-invalid="false">
+                <div id="contact-name-error" class="error-msg">Error: Please enter your name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email Address <span aria-hidden="true">*</span></label>
+                <span id="contact-email-hint" class="field-hint">Format: you@university.edu</span>
+                <input type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="e.g. you@university.edu" aria-describedby="contact-email-hint" required="" data-error="contact-email-error" aria-invalid="false">
+                <div id="contact-email-error" class="error-msg">Error: Enter a valid email address (e.g. you@university.edu).</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-subject" name="subject" placeholder="e.g. Campus partnership, Feature request, Support" required="" data-error="contact-subject-error" aria-invalid="false">
+                <div id="contact-subject-error" class="error-msg">Error: Please enter a subject.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="How can we help you?" required="" data-error="contact-message-error" aria-invalid="false"></textarea>
+                <div id="contact-message-error" class="error-msg">Error: Please enter your message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-contact-submit">
+                <span>Send Message</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true">
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info-stack">
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/connect.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true">
+                <span>Direct Email</span>
+              </h3>
+              <p>You can also reach our team directly at:</p>
+              <a href="mailto:wwwkldulaksha@gmail.com" class="contact-email-link">
+                <span>wwwkldulaksha@gmail.com</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="14" height="14" class="icon-img icon-sm" aria-hidden="true">
+              </a>
+            </div>
+
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/time.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true">
+                <span>Response Time</span>
+              </h3>
+              <p>
+                We usually reply within <strong>24 hours</strong> on weekdays. For peer skill exchange requests, please explore student posts on the <strong>Explore</strong> tab.
+              </p>
+            </div>
+
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/groups.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true">
+                <span>100% Student-to-Student</span>
+              </h3>
+              <p>
+                SkillSwap is non-profit and built for university students to share knowledge freely. No money. Just skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
  <!-- stop editing -->
