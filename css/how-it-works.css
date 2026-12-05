@@ -1,1 +1,681 @@
 /* How It Works page styles*/
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =================================
+           HERO SECTION
+================================= */
+
+.hero {
+
+    margin: 40px 200px;
+
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+
+    align-items: center;
+    gap: 60px;
+    padding: 0px;
+
+}
+
+
+/* =================================
+            HERO LEFT
+================================= */
+
+.hero-left {
+
+    width: 100%;
+
+}
+
+/* Small Label */
+.workflow-label {
+
+    display: inline-block;
+    color: #0089d0;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+
+}
+
+/* Main Heading */
+.hero-left h1 {
+
+    font-size: 35px;
+    font-weight: 800;
+
+    color: #090d17;
+
+    margin-bottom: 5px;
+
+}
+
+/* Description */
+
+.hero-left p {
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    color: #475569;
+
+    max-width: 800px;
+    margin-bottom: 20px;
+
+}
+
+
+/* =================================
+        GET STARTED BUTTON
+================================= */
+
+.workflow-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    background: #0789c9;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 8px 20px;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.workflow-btn:hover {
+
+    background: #0674aa; 
+}
+
+
+/* =================================
+            HERO RIGHT
+================================= */
+
+.hero-right{
+
+    background: #ffffff;
+    border: 1px solid #dedede;
+
+    border-radius: 13px;
+    padding: 20px 20px;
+    width: 100%;
+}
+
+
+/* Card Heading */
+
+.hero-right h3 {
+
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    color: #64748b;
+    margin-bottom: 10px;
+
+}
+
+
+/* =================================
+         HIGHLIGHT ITEMS
+================================= */
+
+.item-name{
+    font-size:15px;
+}
+
+.highlight-item {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #e9edf2;
+
+}
+
+
+/* Remove Last Border */
+.highlight-item:last-child {
+
+    border-bottom: none;
+    padding-bottom: 0;
+
+}
+
+
+/* Left Icon and Text */
+
+.highlight-info {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    font-size: 17px;
+    color: #334155;
+}
+
+/* Icons */
+.highlight-icon {
+
+    font-size: 24px;
+    font-weight: bold;
+    width:20px;
+    height:20px;
+    display: inline-block;
+    
+}
+
+
+/* Students Icon */
+.students-icon {
+    
+    color: #111827;
+}
+
+/* Rating Icon */
+.rating-icon {
+
+    color: #f59e0b;
+    font-size: 27px;
+}
+
+/* Exchange Icon */
+.exchange-icon {
+
+    color: #00a88f;
+    font-size: 27px;
+}
+
+
+/* Right Values */
+.highlight-item strong {
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #090d17;
+    white-space: nowrap;
+}
+
+/* =================================
+         MAIN STEP SECTION
+================================= */
+
+.step_section {
+    position: relative;
+    
+    margin-block: 25px;
+    margin-left:300px;
+    margin-right:200px;
+
+    background: #ffffff;
+    border: 1px solid #dedede;
+    border-radius: 14px;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Number Circle */
+.step-number {
+    position: absolute;
+    left: -81px;
+    top: 0;
+    width: 50px;
+    height: 50px;
+
+    background: #111827;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* Main Content */
+.step-card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+
+/* Left Side */
+.step-details h2 {
+    font-family:poppins;
+    font-size: 20px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.step-details p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+.step-details ul {
+    list-style: none;
+    padding: 0;
+}
+
+.step-details ul li {
+    position: relative;
+    padding-left: 34px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #1e293b;
+}
+
+
+/* Green Checkmarks */
+.step-details ul li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    color: #00a88f;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* Right Skill Box */
+.skill-box {
+    position: relative;
+    overflow: hidden;
+
+    background: #fafafa;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+
+    padding: 5px;
+    padding-left:15px;
+}
+
+
+/* Large Background Number */
+.background-number {
+    position: absolute;
+    top: -10px;
+    right: 15px;
+
+    font-size: 50px;
+    font-weight: 800;
+
+    color: rgba(17, 24, 39, 0.035);
+    pointer-events: none;
+}
+
+/* =================================
+        01   SKIL GROUP
+================================= */
+
+/* Skill Groups */
+.skill-group {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 17px;
+}
+
+.skill-group h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 9px;
+}
+
+
+/* Skill Tags */
+.skill-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.dark-tag {
+    background: #111827;
+    color: #ffffff;
+
+    padding: 6px 13px;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.light-tag {
+    background: #ffffff;
+    color: #334155;
+
+    border: 1px solid #cbd5e1;
+    padding: 6px 13px;
+    border-radius: 7px;
+
+    font-size: 14px;
+}
+
+/* =================================
+        02   MATCH BOX
+================================= */
+
+/* Match Box */
+.match-box {
+    position: relative;
+    background: #fafafa;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Match Content */
+.match-content {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+
+/* Student Profiles */
+.match-profiles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+
+/* Student Images */
+.student-img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+
+/* Connecting Lines */
+.match-line {
+    width: 70px;
+    height: 2px;
+    background: #dedede;
+}
+
+
+/* Match Percentage */
+.match-percentage {
+    font-size: 14px;
+    font-weight: bold;
+    color: #111827;
+    white-space: nowrap;
+}
+
+
+/* Match Description */
+.match-content p {
+    font-size: 16px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* =================================
+         03  SESSION BOX
+================================= */
+
+/* Session Box */
+.session-box {
+    position: relative;
+    min-height: 143px;
+    background: #fafafa;
+
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 22px;
+
+    overflow: hidden;
+}
+
+/* Session Heading */
+.session-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.calendar-icon {
+    font-size: 23px;
+    color: #111827;
+}
+
+.session-heading h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111827;
+}
+
+
+/* Session Details */
+.session-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #dedede;
+    border-radius: 9px;
+    padding: 12px 15px;
+}
+
+
+/* Session Time */
+.session-time {
+    font-size: 16px;
+    color: #1e293b;
+}
+
+
+/* Confirmed Badge */
+.confirmed-badge {
+    background: #111827;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =================================
+         04 REVIEW BOX
+================================= */
+
+/* Review Box */
+.review-box {
+    position: relative;
+    min-height: 135px;
+
+    background: #fafafa;
+
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 22px;
+
+    overflow: hidden;
+}
+
+
+/* Review Content */
+.review-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Review Heading */
+.review-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.star-icon {
+    font-size: 23px;
+    font-weight: bold;
+    color: #f59e0b;
+}
+
+.review-heading h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+}
+
+
+/* Review Message */
+.review-message {
+    background: #ffffff;
+
+    border: 1px solid #dedede;
+    border-radius: 9px;
+
+    padding: 13px 15px;
+}
+
+.review-message p {
+    font-size: 16px;
+    color: #334155;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* =================================
+         JOIN SKILLSWAP BANNER
+================================= */
+
+.join-banner {
+
+    margin: 40px 200px;
+    padding: 30px 40px;
+
+    background: #090d17;
+
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+/* Banner Content */
+
+.banner-content h2 {
+
+    color: #ffffff;
+
+    font-size: 25px;
+    font-weight: 600;
+
+    margin-bottom: 5px;
+
+}
+
+.banner-content p {
+
+    color: #94a3b8;
+    font-size: 16px;
+    margin: 0;
+
+}
+
+
+/* Join Button */
+.join-btn {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+    padding: 5px 25px;
+
+    background: #ffffff;
+    color: #111827;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 9px;
+
+}
+
+
+/* Arrow */
+.join-btn span {
+
+    font-size: 25px;
+
+}
+
+/* Button Hover */
+.join-btn:hover {
+
+    background: #e5e7eb;
+
+}
