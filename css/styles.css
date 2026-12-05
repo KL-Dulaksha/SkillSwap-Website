@@ -510,3 +510,325 @@ h3 {
     gap: 28px;
   }
 }
+
+
+/* ===== Signed-in Navbar Avatar ===== */
+.navbar-auth-btn.is-signed-in {
+  padding: 4px 12px 4px 5px;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.navbar-auth-btn .auth-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 520px) {
+  .navbar-auth-btn.is-signed-in {
+    padding: 0;
+  }
+
+  .navbar-auth-btn.is-signed-in .auth-avatar {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* ===== Skill Exchange Cards (Home & Explore) ===== */
+.skill-card {
+  background: var(--white-100);
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.skill-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.skill-card-avatar-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: flex-start;
+  padding-top: 2px;
+}
+
+.skill-card-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #E2E8F0;
+}
+
+.skill-card-main {
+  min-width: 0;
+}
+
+.skill-card-top {
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.skill-card-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--dark-900);
+  margin-bottom: 0.25rem;
+}
+
+.skill-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  font-size: 0.82rem;
+  color: var(--gray-500);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.meta-item svg {
+  width: 14px;
+  height: 14px;
+  color: var(--gray-400);
+  flex-shrink: 0;
+}
+
+.skill-card-skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.skill-col {
+  min-width: 0;
+}
+
+.skill-col + .skill-col {
+  border-left: 1px solid #E2E8F0;
+  padding-left: 1rem;
+}
+
+.skill-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+  margin-bottom: 0.2rem;
+}
+
+.skill-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--dark-900);
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.skill-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.btn-card-request,
+.btn-card-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.05rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background: var(--white-100);
+  border: 1px solid #CBD5E1;
+  color: var(--dark-900);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-card-request:hover {
+  border-color: var(--dark-900);
+  background: #F8FAFC;
+}
+
+.btn-card-delete {
+  color: var(--gray-700);
+}
+
+.btn-card-delete:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+  background: var(--white-100);
+}
+
+@media (max-width: 720px) {
+  .skill-card {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 1.1rem;
+  }
+
+  .skill-card-avatar {
+    width: 44px;
+    height: 44px;
+  }
+
+  .skill-card-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .btn-card-request,
+  .btn-card-delete {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .skill-card-skills {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .skill-col + .skill-col {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid #F1F5F9;
+    padding-top: 0.65rem;
+  }
+}
+
+/* ===== Modals (Create Post & Request Exchange) ===== */
+.app-modal {
+  margin: auto;
+  width: 92%;
+  max-width: 480px;
+  max-height: 90vh;
+  padding: 1.5rem;
+  border: 1px solid var(--white-400);
+  border-radius: 12px;
+  background: var(--white-100);
+  color: var(--gray-700);
+  overflow-y: auto;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+}
+
+.app-modal::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.modal-subtitle {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  margin: -0.5rem 0 1rem;
+}
+
+.modal-form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.modal-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.modal-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.modal-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--dark-900);
+}
+
+.modal-field input,
+.modal-field select,
+.modal-field textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--dark-900);
+  background: var(--white-100);
+}
+
+.modal-field input[readonly] {
+  background: var(--white-300);
+  color: var(--gray-500);
+}
+
+.modal-field input:focus,
+.modal-field select:focus,
+.modal-field textarea:focus {
+  outline: none;
+  border-color: var(--blue-500);
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  margin-top: 0.4rem;
+}
+
+.btn-modal-cancel,
+.btn-modal-submit {
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-modal-cancel {
+  background: var(--white-100);
+  border: 1px solid #CBD5E1;
+  color: var(--gray-700);
+}
+
+.btn-modal-cancel:hover {
+  background: var(--white-300);
+}
+
+.btn-modal-submit {
+  background: var(--blue-500);
+  border: none;
+  color: var(--white-100);
+}
+
+.btn-modal-submit:hover {
+  background: var(--blue-700);
+}
+
+@media (max-width: 520px) {
+  .modal-field-row {
+    grid-template-columns: 1fr;
+  }
+}

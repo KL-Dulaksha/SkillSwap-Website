@@ -78,8 +78,22 @@
 }
 
 .button_get {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     background-color: var(--white-100);
     color: var(--dark-950);
+}
+
+.button_get img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.button_get img[hidden] {
+    display: none;
 }
 
 .hero-social {
@@ -714,4 +728,37 @@
         flex-direction: column;
         align-items: flex-start;
     }
+}
+
+
+/* ===== Featured Skill Cards Grid ===== */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.featured-grid .skill-card {
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: start;
+}
+
+.featured-grid .skill-card-avatar {
+  width: 48px;
+  height: 48px;
+}
+
+.featured-grid .skill-card-actions {
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+}
+
+@media (max-width: 900px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.featured-grid[hidden] {
+  display: none;
 }
