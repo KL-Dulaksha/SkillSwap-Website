@@ -74,7 +74,7 @@
             placeholder="Search skills, people, or categories (e.g. Python, Figma, Marketing)..."
           >
         </div>
-        <button type="button" class="btn-filter-toggle" id="btnToggleFilter">
+        <button type="button" class="btn-filter-toggle" id="btnToggleFilter" aria-expanded="false" aria-controls="filterSidebar">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#FFFFFF"><path d="M11,21V15h2v2h8v2H13v2H11ZM3,19V17H9v2H3Zm4-4V13H3V11H7V9H9v6H7Zm4-2V11H21v2H11Zm4-4V3h2V5h4V7H17V9H15ZM3,7V5H13V7H3Z"/></svg>
           <span>Filter</span>
         </button>
@@ -83,7 +83,7 @@
       <!-- Sidebar + Listings Layout -->
       <div class="explore-layout">
         <!-- Left Sidebar Filters -->
-        <aside class="filter-sidebar" id="filterSidebar">
+        <aside class="filter-sidebar is-collapsed" id="filterSidebar">
           <!-- Categories -->
           <div class="filter-group">
             <h2 class="filter-heading">
@@ -181,8 +181,7 @@
               <div class="select-wrap">
                 <select id="sortSelect">
                   <option value="recent" selected>Most Recent</option>
-                  <option value="rating">Highest Rated</option>
-                  <option value="swaps">Most Swaps</option>
+                  <option value="oldest">Oldest First</option>
                 </select>
               </div>
             </div>
@@ -200,6 +199,9 @@
 
           <!-- Dynamic cards container (when posts exist) -->
           <div class="skills-grid" id="skillsGrid" hidden></div>
+
+          <!-- Pagination -->
+          <nav class="pagination" id="pagination" aria-label="Skill listings pages" hidden></nav>
         </section>
       </div>
     </div>
@@ -267,6 +269,72 @@
     </nav>
   </dialog>
 
+  <!-- Create Skill Post Dialog -->
+  <dialog id="create-post-dialog" class="app-modal">
+    <div class="modal-header">
+      <h2>Post a Skill Exchange</h2>
+      <button type="button" class="modal-close" id="btnCloseCreateModal" title="Close">
+        <span>&times;</span>
+      </button>
+    </div>
+
+    <form id="createPostForm" class="modal-form">
+      <div class="modal-field">
+        <label for="postAuthorName">Your Name (from Google)</label>
+        <input type="text" id="postAuthorName" readonly>
+      </div>
+
+      <div class="modal-field">
+        <label for="postTeachSkill">What You Can Teach *</label>
+        <input type="text" id="postTeachSkill" placeholder="e.g. Python Basics &amp; Problem Solving" required>
+      </div>
+
+      <div class="modal-field">
+        <label for="postLearnSkill">What You Need to Learn *</label>
+        <input type="text" id="postLearnSkill" placeholder="e.g. UI/UX Design with Figma" required>
+      </div>
+
+      <div class="modal-field-row">
+        <div class="modal-field">
+          <label for="postCategory">Category *</label>
+          <select id="postCategory" required>
+            <option value="programming-tech">Programming &amp; Tech</option>
+            <option value="design">Design</option>
+            <option value="business">Business</option>
+            <option value="language">Language</option>
+            <option value="creative">Creative</option>
+            <option value="lifestyle">Lifestyle</option>
+          </select>
+        </div>
+
+        <div class="modal-field">
+          <label for="postLevel">Skill Level *</label>
+          <select id="postLevel" required>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="modal-field">
+        <label for="postAvailability">Availability *</label>
+        <select id="postAvailability" required>
+          <option value="weekdays">Weekdays</option>
+          <option value="weekends">Weekends</option>
+          <option value="any">Any Time (Flexible)</option>
+        </select>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-modal-cancel" id="btnCancelCreate">Cancel</button>
+        <button type="submit" class="btn-modal-submit">Publish Post</button>
+      </div>
+    </form>
+  </dialog>
+
   <script src="js/navbar.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/explore.js"></script>
 </body>
 </html>
