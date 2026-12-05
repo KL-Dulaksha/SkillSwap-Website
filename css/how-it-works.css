@@ -1,20 +1,17 @@
 /* How It Works page styles*/
 /* General Styles */
-* {
+main,
+main * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
+main {
+    font-family: 'Plus Jakarta Sans', sans-serif;
     background: #f8fafc;
     color: #1e293b;
     line-height: 1.6;
-}
-
-html {
-    scroll-behavior: smooth;
 }
 
 /* =================================
@@ -22,14 +19,14 @@ html {
 ================================= */
 
 .hero {
-
-    margin: 40px 200px;
+    width: min(1120px, calc(100% - 48px));
+    margin: clamp(32px, 5vw, 56px) auto;
 
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr);
 
     align-items: center;
-    gap: 60px;
+    gap: clamp(28px, 5vw, 60px);
     padding: 0px;
 
 }
@@ -61,14 +58,7 @@ html {
 
 /* Main Heading */
 .hero-left h1 {
-
-    font-size: 35px;
-    font-weight: 800;
-
-    color: #090d17;
-
-    margin-bottom: 5px;
-
+    margin-bottom: 1rem;
 }
 
 /* Description */
@@ -113,7 +103,7 @@ html {
 
 .workflow-btn:hover {
 
-    background: #0674aa; 
+    background: #0674aa;
 }
 
 
@@ -121,7 +111,7 @@ html {
             HERO RIGHT
 ================================= */
 
-.hero-right{
+.hero-right {
 
     background: #ffffff;
     border: 1px solid #dedede;
@@ -151,8 +141,8 @@ html {
          HIGHLIGHT ITEMS
 ================================= */
 
-.item-name{
-    font-size:15px;
+.item-name {
+    font-size: 15px;
 }
 
 .highlight-item {
@@ -195,16 +185,16 @@ html {
 
     font-size: 24px;
     font-weight: bold;
-    width:20px;
-    height:20px;
+    width: 20px;
+    height: 20px;
     display: inline-block;
-    
+
 }
 
 
 /* Students Icon */
 .students-icon {
-    
+
     color: #111827;
 }
 
@@ -239,15 +229,14 @@ html {
 
 .step_section {
     position: relative;
-    
+    width: min(920px, calc(100% - 48px));
     margin-block: 25px;
-    margin-left:300px;
-    margin-right:200px;
+    margin-inline: auto;
 
     background: #ffffff;
     border: 1px solid #dedede;
     border-radius: 14px;
-    padding: 15px 35px;
+    padding: 24px 32px;
     display: flex;
     align-items: center;
 }
@@ -256,8 +245,8 @@ html {
 /* Number Circle */
 .step-number {
     position: absolute;
-    left: -81px;
-    top: 0;
+    left: 18px;
+    top: 22px;
     width: 50px;
     height: 50px;
 
@@ -278,16 +267,18 @@ html {
 /* Main Content */
 .step-card {
     width: 100%;
+    min-width: 0;
+    padding-left: 52px;
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: minmax(0, 1.2fr) minmax(240px, 1fr);
     align-items: center;
-    gap: 50px;
+    gap: clamp(24px, 4vw, 50px);
 }
 
 
 /* Left Side */
 .step-details h2 {
-    font-family:poppins;
+    font-family: 'Outfit', sans-serif;
     font-size: 20px;
     font-weight: 800;
     color: #111827;
@@ -308,21 +299,22 @@ html {
 
 .step-details ul li {
     position: relative;
-    padding-left: 34px;
     margin-bottom: 8px;
     font-size: 15px;
     color: #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 
 /* Green Checkmarks */
 .step-details ul li::before {
-    content: "\2713";
-    position: absolute;
-    left: 0;
-    color: #00a88f;
-    font-size: 22px;
-    font-weight: bold;
+    content: "";
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M9.55,18l-5.7-5.7l1.43-1.42l4.28,4.28l9.18-9.18L20.15,7.4L9.55,18Z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 
@@ -336,7 +328,7 @@ html {
     border-radius: 12px;
 
     padding: 5px;
-    padding-left:15px;
+    padding-left: 15px;
 }
 
 
@@ -607,9 +599,9 @@ html {
 ================================= */
 
 .join-banner {
-
-    margin: 40px 200px;
-    padding: 30px 40px;
+    width: min(1120px, calc(100% - 48px));
+    margin: 40px auto;
+    padding: 30px clamp(24px, 4vw, 40px);
 
     background: #090d17;
 
@@ -618,6 +610,7 @@ html {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 24px;
 
 }
 
@@ -678,4 +671,96 @@ html {
 
     background: #e5e7eb;
 
+}
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .step_section {
+        width: calc(100% - 32px);
+        padding: 20px;
+    }
+
+    .step-card {
+        padding-left: 0;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .step-number {
+        left: 18px;
+        top: 18px;
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .step-details {
+        padding-top: 48px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero,
+    .join-banner {
+        width: calc(100% - 32px);
+    }
+
+    .hero-left h1 {
+        font-size: clamp(2.25rem, 11vw, 3rem);
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+    }
+
+    .highlight-item {
+        gap: 12px;
+    }
+
+    .highlight-info {
+        gap: 8px;
+    }
+
+    .match-profiles {
+        gap: 4px;
+    }
+
+    .match-line {
+        width: clamp(24px, 10vw, 48px);
+    }
+
+    .step_section {
+        padding: 16px;
+    }
+
+    .step-details ul li {
+        align-items: flex-start;
+    }
+
+    .skill-box,
+    .match-box,
+    .session-box,
+    .review-box {
+        padding: 16px;
+    }
+
+    .session-details {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .join-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .join-btn {
+        width: 100%;
+    }
 }
