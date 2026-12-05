@@ -16,12 +16,6 @@ main{
     font-weight: bold;
 }
 
-#mission h2{
-    font-family:'Outfit';
-    font-size: 50px;
-    color: var(--dark-800);
-    margin-bottom: 9px;
-}
 
 #mission p{
     max-width: 620px;

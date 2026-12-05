@@ -26,13 +26,10 @@
 }
 
 .directory-label {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #2563eb;
-  margin-bottom: 0.45rem;
+ color:var(--blue-500);
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: bold;
 }
 
 .explore-main-title {
@@ -46,7 +43,7 @@
 
 .explore-main-subtitle {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: #64748b;
   line-height: 1.5;
 }
@@ -56,7 +53,7 @@
   align-items: center;
   gap: 0.35rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 600;
   padding: 0.55rem 0.95rem;
   border-radius: 6px;
@@ -108,7 +105,7 @@
   outline: none;
   background: transparent;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.88rem;
+  font-size: 1rem;
   color: #0f172a;
 }
 
@@ -121,7 +118,7 @@
   align-items: center;
   gap: 0.45rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 600;
   padding: 0.65rem 1rem;
   border-radius: 8px;
@@ -169,7 +166,7 @@
   align-items: center;
   gap: 0.45rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.82rem;
+  font-size: 1rem;
   font-weight: 700;
   color: #0f172a;
   margin: 0 0 0.75rem;
@@ -191,7 +188,7 @@
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  font-size: 0.82rem;
+  font-size: 1rem;
   color: #475569;
   cursor: pointer;
   user-select: none;
@@ -213,7 +210,7 @@
   justify-content: center;
   gap: 0.4rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.8rem;
+  font-size: 1rem;
   font-weight: 600;
   padding: 0.55rem 0.75rem;
   border-radius: 6px;
@@ -252,7 +249,7 @@
 
 .listings-count {
   margin: 0;
-  font-size: 0.84rem;
+  font-size: 1rem;
   color: #64748b;
 }
 
@@ -267,21 +264,22 @@
   gap: 0.5rem;
 }
 
+
 .sort-control label {
-  font-size: 0.78rem;
+  font-size: 1rem;
   color: #64748b;
   white-space: nowrap;
 }
 
 .select-wrap select {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.8rem;
+  font-size: 1rem;
   font-weight: 600;
   color: #0f172a;
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 6px;
-  padding: 0.42rem 0.75rem;
+  padding: 0.42rem 1rem;
   cursor: pointer;
   outline: none;
 }
@@ -317,21 +315,21 @@
 
 .empty-title {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.92rem;
+  font-size: 1rem;
   font-weight: 700;
   color: #0f172a;
   margin: 0 0 0.3rem;
 }
 
 .empty-subtitle {
-  font-size: 0.8rem;
+  font-size: 1rem;
   color: #64748b;
   margin: 0 0 1.25rem;
 }
 
 .btn-create-first {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.8rem;
+  font-size: 1rem;
   font-weight: 600;
   padding: 0.5rem 0.95rem;
   border-radius: 6px;
