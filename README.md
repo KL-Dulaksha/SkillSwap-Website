@@ -1,8 +1,14 @@
 # SkillSwap – Peer-to-Peer Skill Exchange Platform
 
-\<p align="center">   \<strong>Exchange Skills. Build Together.\</strong>   \<br />   A peer-to-peer skill exchange platform built for University of Ruhuna students. \</p>
+<p align="center">
+  <strong>Exchange Skills. Build Together.</strong>
+  <br />
+  A peer-to-peer skill exchange platform built for University of Ruhuna students.
+</p>
 
-\<p align="center">   \<a href="[https://skillswap-ruhuna.web.app/](https://skillswap-ruhuna.web.app/)">Visit SkillSwap\</a> \</p>
+<p align="center">
+  <a href="https://skillswap-ruhuna.web.app/">Visit SkillSwap</a>
+</p>
 
 ---
 
@@ -91,32 +97,3 @@ SkillSwap-Website/
 ├── firebase.json
 ├── firestore.rules
 └── README.md
-```
-
-## Project Objectives
-
-- Encourage collaborative learning among university students.
-- Create opportunities for students to teach and learn from each other.
-- Make knowledge sharing accessible without monetary transactions.
-- Help students discover new skills and develop existing ones.
-- Build a stronger university learning community.
-
-## Project Information
-
-| Detail          | Description                   |
-| --------------- | ----------------------------- |
-| Project Name    | SkillSwap                     |
-| Project Type    | Web-Based Application         |
-| Target Audience | University of Ruhuna Students |
-| Platform        | Web                           |
-| Exchange Model  | Peer-to-Peer Skill Exchange   |
-| Hosting         | Firebase Hosting              |
-| Database        | Cloud Firestore               |
-
----
-
-\<p align="center">
-&#x20; \<strong>Your Skills Are Someone Else's Opportunity.\</strong>
-&#x20; \<br />
-&#x20; SkillSwap – Exchange Skills. Build Together.
-\</p>
