@@ -4,6 +4,13 @@ import { openGmailCompose } from './skills-ui.js';
 const CONTACT_EMAIL = 'wwwkldulaksha@gmail.com';
 const contactForm = document.getElementById('contact-form');
 
+document.querySelectorAll('a[href*="mail.google.com/mail/"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    openGmailCompose({ to: CONTACT_EMAIL });
+  });
+});
+
 function setFieldValid(input, isValid) {
   input.classList.toggle('user-invalid-fallback', !isValid);
   input.classList.toggle('user-valid-fallback', isValid);

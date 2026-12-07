@@ -29,8 +29,20 @@ function escapeHtml(text = '') {
   return div.innerHTML;
 }
 
-/** Opens Gmail Compose in a popup window with optional pre-filled subject and body. */
+/** Opens Gmail Compose on desktop, or native mailto: (Gmail app compose) on mobile. */
 export function openGmailCompose({ to = '', subject = '', body = '' } = {}) {
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  if (isMobile) {
+    const mailtoParams = new URLSearchParams();
+    if (subject) mailtoParams.set('subject', subject);
+    if (body) mailtoParams.set('body', body);
+    // Replace '+' with '%20' so mobile mail apps don't show literal '+' signs
+    const queryStr = mailtoParams.toString().replace(/\+/g, '%20');
+    window.location.href = `mailto:${encodeURIComponent(to)}${queryStr ? `?${queryStr}` : ''}`;
+    return;
+  }
+
   const params = new URLSearchParams({ view: 'cm', fs: '1' });
   if (to) params.set('to', to);
   if (subject) params.set('su', subject);
